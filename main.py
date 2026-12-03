@@ -108,9 +108,9 @@ def enviar_alerta_grupo(mensaje):
 # ==========================================
 def capturar_video_rtsp():
     global ultimo_frame_raw
-    usuario = "admin"
-    password = "admin2021"  
-    ip_dvr = "192.168.1.39"              
+    usuario = ""
+    password = ""  
+    ip_dvr = ""              
     canal = "1"                      
     ruta_camara = f"rtsp://{usuario}:{password}@{ip_dvr}:554/cam/realmonitor?channel={canal}&subtype=0"
     
